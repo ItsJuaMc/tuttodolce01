@@ -180,53 +180,20 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 md:h-20">
 
-        <!-- Logo -->
-        <a href="#" class="flex items-center gap-2 group">
+        <!-- Brand -->
+        <a href="#" class="flex items-center gap-2 group" aria-label="Tutto Dolce home">
           <span class="text-2xl" aria-hidden="true">🧁</span>
           <span class="font-display text-xl md:text-2xl font-bold text-cacao tracking-tight">
             Tutto <span class="text-dorado">Dolce</span>
           </span>
         </a>
 
-        <!-- Desktop Nav -->
-        <nav class="hidden md:flex items-center gap-8" aria-label="Navegación principal">
-          <a href="#inicio" class="nav-link text-sm font-medium text-cacao-light hover:text-cacao">Inicio</a>
-          <a href="#catalogo" class="nav-link text-sm font-medium text-cacao-light hover:text-cacao">Catálogo</a>
-          <a href="#especialidades" class="nav-link text-sm font-medium text-cacao-light hover:text-cacao">Especialidades</a>
-          <a href="#nosotros" class="nav-link text-sm font-medium text-cacao-light hover:text-cacao">Sobre Nosotros</a>
-          <a href="#contacto" class="nav-link text-sm font-medium text-cacao-light hover:text-cacao">Contacto</a>
-        </nav>
-
-        <!-- CTA + Mobile Toggle -->
-        <div class="flex items-center gap-3">
-          <!-- WhatsApp Button -->
-          <a href="https://wa.me/5493424471643?text=Hola!%20Quiero%20hacer%20un%20pedido" target="_blank" rel="noopener noreferrer"
-             class="hidden sm:inline-flex items-center gap-2 bg-cacao hover:bg-cacao-light text-cream px-4 py-2 rounded-full text-sm font-medium transition-colors">
-            <i data-lucide="message-circle" class="w-4 h-4"></i>
-            Hacer Pedido
-          </a>
-
-          <!-- Mobile hamburger -->
-          <button id="mobile-toggle" class="md:hidden p-2 rounded-lg hover:bg-vanilla/60 transition-colors" aria-label="Abrir menú" aria-expanded="false">
-            <i data-lucide="menu" class="w-6 h-6 text-cacao"></i>
-          </button>
-        </div>
-      </div>
-
-      <!-- Mobile Menu -->
-      <div id="mobile-menu" class="mobile-menu hidden md:hidden pb-4">
-        <nav class="flex flex-col gap-1 bg-white/80 backdrop-blur-md rounded-2xl p-4 shadow-lg" aria-label="Menú móvil">
-          <a href="#inicio" class="mobile-nav-link px-4 py-3 rounded-xl text-sm font-medium text-cacao-light hover:bg-vanilla hover:text-cacao transition-colors">Inicio</a>
-          <a href="#catalogo" class="mobile-nav-link px-4 py-3 rounded-xl text-sm font-medium text-cacao-light hover:bg-vanilla hover:text-cacao transition-colors">Catálogo</a>
-          <a href="#especialidades" class="mobile-nav-link px-4 py-3 rounded-xl text-sm font-medium text-cacao-light hover:bg-vanilla hover:text-cacao transition-colors">Especialidades</a>
-          <a href="#nosotros" class="mobile-nav-link px-4 py-3 rounded-xl text-sm font-medium text-cacao-light hover:bg-vanilla hover:text-cacao transition-colors">Sobre Nosotros</a>
-          <a href="#contacto" class="mobile-nav-link px-4 py-3 rounded-xl text-sm font-medium text-cacao-light hover:bg-vanilla hover:text-cacao transition-colors">Contacto</a>
-          <a href="https://wa.me/5493424471643?text=Hola!%20Quiero%20hacer%20un%20pedido" target="_blank" rel="noopener noreferrer"
-             class="flex items-center justify-center gap-2 mt-2 bg-cacao text-cream px-4 py-3 rounded-xl text-sm font-medium">
-            <i data-lucide="message-circle" class="w-4 h-4"></i>
-            Hacer Pedido por WhatsApp
-          </a>
-        </nav>
+        <!-- WhatsApp CTA -->
+        <a href="https://wa.me/5493424471643?text=Hola!%20Quiero%20hacer%20un%20pedido" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-cacao hover:bg-cacao-light text-cream px-4 py-2 rounded-full text-sm font-medium transition-colors shadow-lg shadow-cacao/10">
+          <img src="images/whatsapp-logo.png" alt="" class="w-4 h-4" aria-hidden="true" />
+          Hacer Pedido
+        </a>
       </div>
     </div>
   </header>
@@ -269,7 +236,7 @@
             </a>
             <a href="https://wa.me/5493424471643?text=Hola!%20Quiero%20hacer%20un%20pedido" target="_blank" rel="noopener noreferrer"
                class="inline-flex items-center justify-center gap-2 bg-white/70 hover:bg-white border border-cacao/15 text-cacao px-7 py-3.5 rounded-full text-sm font-semibold transition-colors backdrop-blur-sm">
-              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <img src="images/whatsapp-logo.png" alt="" class="w-5 h-5" aria-hidden="true" />
               Hacer un Pedido
             </a>
           </div>
@@ -414,116 +381,10 @@
     </div>
   </section>
 
-  <!-- ===================== TESTIMONIOS ===================== -->
-  <section id="testimonios" class="py-16 md:py-24 bg-cream">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      <div class="scroll-reveal text-center mb-12">
-        <span class="inline-block text-xs font-semibold tracking-widest uppercase text-dorado mb-2">Nuestros Clientes</span>
-        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-cacao">
-          Lo que dicen de nosotros
-        </h2>
-      </div>
-
-      <!-- Testimonials Swiper -->
-      <div class="scroll-reveal swiper testimonial-swiper max-w-5xl mx-auto">
-        <div class="swiper-wrapper pb-12">
-
-          <!-- Testimonial 1 -->
-          <div class="swiper-slide">
-            <div class="testimonial-card bg-white/70 backdrop-blur-sm rounded-3xl p-8 border border-cacao/5 text-center">
-              <div class="flex justify-center gap-1 mb-4">
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-              </div>
-              <p class="text-cacao-light text-sm leading-relaxed mb-5 italic">
-                "La torta de mi casamiento fue un sueño hecho realidad. No solo era hermosa, 
-                ¡el sabor dejó a todos sin palabras! Gracias por hacer ese día aún más especial."
-              </p>
-              <div>
-                <p class="font-semibold text-cacao text-sm">Valentina R.</p>
-                <p class="text-xs text-cacao-light">Novia feliz 💍</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Testimonial 2 -->
-          <div class="swiper-slide">
-            <div class="testimonial-card bg-white/70 backdrop-blur-sm rounded-3xl p-8 border border-cacao/5 text-center">
-              <div class="flex justify-center gap-1 mb-4">
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-              </div>
-              <p class="text-cacao-light text-sm leading-relaxed mb-5 italic">
-                "Soy celíaca y por primera vez probé macarons que están a la altura de los 
-                tradicionales. ¡Son increíbles! Por fin una pastelería que piensa en todos."
-              </p>
-              <div>
-                <p class="font-semibold text-cacao text-sm">Carolina M.</p>
-                <p class="text-xs text-cacao-light">Cliente frecuente 🌿</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Testimonial 3 -->
-          <div class="swiper-slide">
-            <div class="testimonial-card bg-white/70 backdrop-blur-sm rounded-3xl p-8 border border-cacao/5 text-center">
-              <div class="flex justify-center gap-1 mb-4">
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-              </div>
-              <p class="text-cacao-light text-sm leading-relaxed mb-5 italic">
-                "Pedimos la caja de macarons para un regalo corporativo y fue un éxito total. 
-                La presentación impecable y el sabor exquisito. ¡Ya tenemos proveedor fijo!"
-              </p>
-              <div>
-                <p class="font-semibold text-cacao text-sm">Martín L.</p>
-                <p class="text-xs text-cacao-light">Evento corporativo 🏢</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Testimonial 4 -->
-          <div class="swiper-slide">
-            <div class="testimonial-card bg-white/70 backdrop-blur-sm rounded-3xl p-8 border border-cacao/5 text-center">
-              <div class="flex justify-center gap-1 mb-4">
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-                <i data-lucide="star" class="w-4 h-4 text-dorado fill-dorado"></i>
-              </div>
-              <p class="text-cacao-light text-sm leading-relaxed mb-5 italic">
-                "La tarta de frutos rojos que pedí para el cumple de mi mamá fue espectacular. 
-                Masa crocante, crema suave, frutas frescas... ¡Perfección en cada capa!"
-              </p>
-              <div>
-                <p class="font-semibold text-cacao text-sm">Lucía G.</p>
-                <p class="text-xs text-cacao-light">Cumpleaños especial 🎂</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="swiper-pagination"></div>
-      </div>
-    </div>
-  </section>
-
   <!-- ===================== SOBRE NOSOTROS ===================== -->
-  <section id="nosotros" class="py-16 md:py-24 bg-gradient-to-b from-cream to-vanilla">
+  <!-- <section id="nosotros" class="py-16 md:py-24 bg-gradient-to-b from-cream to-vanilla">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
-
-        <!-- Image -->
         <div class="scroll-reveal relative">
           <img src="https://images.unsplash.com/photo-1556217477-d325251ece38?w=600&h=700&fit=crop&q=80"
                alt="Chef pastelera decorando un postre artesanal en el taller"
@@ -535,7 +396,6 @@
           </div>
         </div>
 
-        <!-- Text -->
         <div class="scroll-reveal space-y-6" style="transition-delay: 0.15s">
           <span class="inline-block text-xs font-semibold tracking-widest uppercase text-dorado">Nuestra Historia</span>
           <h2 class="font-display text-3xl sm:text-4xl font-bold text-cacao leading-snug">
@@ -570,21 +430,23 @@
         </div>
       </div>
     </div>
-  </section>
-
+  </section> -->
+  
   <!-- ===================== GALERÍA / INSTAGRAM ===================== -->
   <section class="py-16 md:py-20 bg-vanilla">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="scroll-reveal text-center mb-10">
         <span class="inline-block text-xs font-semibold tracking-widest uppercase text-dorado mb-2">Síguenos</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-cacao">
-          <i data-lucide="instagram" class="w-8 h-8 inline-block align-text-bottom mr-2 text-rosa-hover"></i>
-          @tuttodolce01
+          <a href="https://www.instagram.com/tuttodolce01/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 hover:opacity-90 transition-opacity" aria-label="Ir al perfil de Instagram de Tutto Dolce">
+            <img src="images/instagram.png" alt="Instagram" class="w-8 h-8 inline-block align-text-bottom" aria-hidden="true" />
+            <span>@tuttodolce01</span>
+          </a>
         </h2>
       </div>
 
       <div class="scroll-reveal grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
-        <a href="#" class="group relative overflow-hidden rounded-2xl aspect-square">
+        <a href="https://www.instagram.com/tuttodolce01/" class="group relative overflow-hidden rounded-2xl aspect-square">
           <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&h=400&fit=crop&q=75"
                alt="Macarons coloridos en exhibición"
                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -593,7 +455,7 @@
             <i data-lucide="heart" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
           </div>
         </a>
-        <a href="#" class="group relative overflow-hidden rounded-2xl aspect-square">
+        <a href="https://www.instagram.com/tuttodolce01/" class="group relative overflow-hidden rounded-2xl aspect-square">
           <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=400&fit=crop&q=75"
                alt="Torta de bodas elegante de varios pisos"
                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -602,7 +464,7 @@
             <i data-lucide="heart" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
           </div>
         </a>
-        <a href="#" class="group relative overflow-hidden rounded-2xl aspect-square">
+        <a href="https://www.instagram.com/tuttodolce01/" class="group relative overflow-hidden rounded-2xl aspect-square">
           <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=400&h=400&fit=crop&q=75"
                alt="Cupcakes con decoración artesanal floral"
                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -611,7 +473,7 @@
             <i data-lucide="heart" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
           </div>
         </a>
-        <a href="#" class="group relative overflow-hidden rounded-2xl aspect-square">
+        <a href="https://www.instagram.com/tuttodolce01/" class="group relative overflow-hidden rounded-2xl aspect-square">
           <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=400&h=400&fit=crop&q=75"
                alt="Tarta de frutillas con crema pastelera"
                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -631,23 +493,41 @@
         <span class="inline-block text-xs font-semibold tracking-widest uppercase text-dorado mb-2">Contacto</span>
       </div>
 
-      <!-- CTA Card -->
-      <div class="scroll-reveal max-w-2xl mx-auto bg-white/70 backdrop-blur-sm rounded-3xl border border-cacao/5 p-8 md:p-12 text-center shadow-sm">
-        <div class="w-20 h-20 mx-auto mb-6 bg-green-100/60 rounded-full flex items-center justify-center">
-          <i data-lucide="message-circle" class="w-10 h-10 text-green-600"></i>
+      <div class="grid gap-6 md:grid-cols-2">
+        <!-- CTA Card WhatsApp -->
+        <div class="scroll-reveal bg-white/70 backdrop-blur-sm rounded-3xl border border-cacao/5 p-8 md:p-12 text-center shadow-sm">
+          <div class="w-20 h-20 mx-auto mb-6 bg-green-100/60 rounded-full flex items-center justify-center">
+            <img src="images/whatsapp-logo.png" alt="" class="w-10 h-10" aria-hidden="true" />
+          </div>
+          <h3 class="font-display text-2xl font-bold text-cacao mb-3">Escribinos por WhatsApp</h3>
+          <p class="text-cacao-light text-sm mb-6 leading-relaxed">
+            Respondemos consultas de lunes a domingos de 9:00 a 20:00 hs.
+            Pedidos con 48hs de anticipación.
+          </p>
+          <a href="https://wa.me/5493424471643?text=Hola!%20Quiero%20consultar%20sobre%20un%20pedido%20especial." 
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-full text-sm font-semibold transition-colors shadow-lg shadow-green-600/20">
+            <img src="images/whatsapp-logo.png" alt="" class="w-5 h-5 brightness-0 invert" aria-hidden="true" />
+            Chatear Ahora
+          </a>
         </div>
-        <h3 class="font-display text-2xl font-bold text-cacao mb-3">Escribinos por WhatsApp</h3>
-        <p class="text-cacao-light text-sm mb-6 leading-relaxed">
-          Respondemos consultas de lunes a sábados de 9:00 a 19:00 hs. 
-          Pedidos con 48hs de anticipación.
-        </p>
-        <a href="https://wa.me/5493424471643?text=Hola!%20Quiero%20consultar%20sobre%20un%20pedido%20especial." 
-           target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-full text-sm font-semibold transition-colors shadow-lg shadow-green-600/20">
-          <i data-lucide="message-circle" class="w-5 h-5"></i>
-          Chatear Ahora
-        </a>
-        <p class="mt-4 text-xs text-cacao-light">📞 También podés llamarnos al (342) 447-1643</p>
+
+        <!-- CTA Card Instagram -->
+        <div class="scroll-reveal bg-white/70 backdrop-blur-sm rounded-3xl border border-cacao/5 p-8 md:p-12 text-center shadow-sm">
+          <div class="w-20 h-20 mx-auto mb-6 bg-pink-100/60 rounded-full flex items-center justify-center">
+            <img src="images/instagram.png" alt="Instagram" class="w-10 h-10" aria-hidden="true" />
+          </div>
+          <h3 class="font-display text-2xl font-bold text-cacao mb-3">Contactanos por Instagram</h3>
+          <p class="text-cacao-light text-sm mb-6 leading-relaxed">
+            Seguinos para ver novedades, pedidos especiales y productos del día.
+            Escribinos en DM y te respondemos enseguida.
+          </p>
+          <a href="https://www.instagram.com/tuttodolce01/" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-600 hover:to-rose-600 text-white px-8 py-4 rounded-full text-sm font-semibold transition-colors shadow-lg shadow-pink-500/20">
+            <img src="images/instagramwhite.png" alt="" class="w-5 h-5" aria-hidden="true" />
+            @tuttodolce01
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -655,10 +535,10 @@
   <!-- ===================== FOOTER ===================== -->
   <footer class="bg-cacao text-cream/80 pt-14 pb-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 mb-12 items-start">
 
         <!-- Brand -->
-        <div class="space-y-4">
+        <div class="space-y-4 md:pr-8">
           <a href="#" class="flex items-center gap-2">
             <span class="text-2xl" aria-hidden="true">🧁</span>
             <span class="font-display text-xl font-bold text-cream">
@@ -670,47 +550,32 @@
           </p>
         </div>
 
-        <!-- Horarios -->
-        <div>
-          <h4 class="font-display text-sm font-bold text-cream mb-4">Horarios</h4>
-          <ul class="space-y-2 text-sm text-cream/60">
-            <li class="flex justify-between"><span>Lunes – Viernes</span> <span>9:00 – 19:00</span></li>
-            <li class="flex justify-between"><span>Sábados</span> <span>9:00 – 14:00</span></li>
-            <li class="flex justify-between"><span>Domingos</span> <span class="text-rosa-hover">Cerrado</span></li>
-          </ul>
-        </div>
-
-        <!-- Navegación -->
-        <div>
-          <h4 class="font-display text-sm font-bold text-cream mb-4">Navegación</h4>
-          <ul class="space-y-2 text-sm">
-            <li><a href="#inicio" class="text-cream/60 hover:text-dorado transition-colors">Inicio</a></li>
-            <li><a href="#catalogo" class="text-cream/60 hover:text-dorado transition-colors">Catálogo</a></li>
-            <li><a href="#especialidades" class="text-cream/60 hover:text-dorado transition-colors">Especialidades</a></li>
-            <li><a href="#nosotros" class="text-cream/60 hover:text-dorado transition-colors">Sobre Nosotros</a></li>
-            <li><a href="#contacto" class="text-cream/60 hover:text-dorado transition-colors">Contacto</a></li>
-          </ul>
+        <!-- Horarios de pedidos -->
+        <div class="md:justify-self-center md:max-w-xs">
+          <h4 class="font-display text-sm font-bold text-cream mb-4">Horarios de Pedidos</h4>
+          <p class="text-sm text-cream/60 leading-relaxed">
+            Los pedidos se realizan con al menos 48 horas de anticipación para garantizar frescura y calidad.
+          </p>
         </div>
 
         <!-- Redes & Dirección -->
-        <div>
+        <div class="md:justify-self-end">
+          <h4 class="font-display text-sm font-bold text-cream mb-4">Seguinos</h4>
           <div class="flex gap-3">
-            <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-full bg-cream/10 hover:bg-dorado/30 flex items-center justify-center transition-colors">
-              <i data-lucide="instagram" class="w-4 h-4 text-cream"></i>
-            </a>
-            <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-full bg-cream/10 hover:bg-dorado/30 flex items-center justify-center transition-colors">
-              <i data-lucide="facebook" class="w-4 h-4 text-cream"></i>
+            <a href="https://www.instagram.com/tuttodolce01/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"
+               class="w-10 h-10 rounded-full bg-cream/10 hover:bg-dorado/30 flex items-center justify-center transition-colors">
+              <img src="images/instagramwhite.png" alt="" class="w-4 h-4" aria-hidden="true" />
             </a>
             <a href="https://wa.me/5493424471643" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"
                class="w-10 h-10 rounded-full bg-cream/10 hover:bg-green-600/40 flex items-center justify-center transition-colors">
-              <i data-lucide="message-circle" class="w-4 h-4 text-cream"></i>
+              <img src="images/whatsapp-logo.png" alt="" class="w-4 h-4 brightness-0 invert" aria-hidden="true" />
             </a>
           </div>
         </div>
       </div>
 
       <div class="border-t border-cream/10 pt-6 text-center text-xs text-cream/40">
-        © 2026 Tutto Dolce. Todos los derechos reservados. Hecho con 🤎 y harina.
+        © 2026 Tutto Dolce. Todos los derechos reservados.
       </div>
     </div>
   </footer>
@@ -720,7 +585,7 @@
      target="_blank" rel="noopener noreferrer"
      class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-green-500 hover:bg-green-600 rounded-full shadow-lg shadow-green-500/30 flex items-center justify-center transition-all hover:scale-110"
      aria-label="Contactar por WhatsApp">
-    <i data-lucide="message-circle" class="w-6 h-6 text-white"></i>
+    <img src="images/whatsapp-logo.png" alt="" class="w-6 h-6 brightness-0 invert" aria-hidden="true" />
   </a>
 
   <!-- ===================== SCRIPTS ===================== -->
@@ -733,44 +598,35 @@
     const products = [
       {
         id: 1,
-        name: 'Torta Selva Negra',
+        name: 'Cheesecake',
         category: 'tortas',
         badge: 'Bestseller',
         badgeColor: 'bg-dorado text-white',
-        description: 'Capas de bizcochuelo de chocolate, crema chantilly, cerezas al kirsch y virutas de cacao. Un clásico irresistible.',
-        price: 18500,
+        description: 'Queso crema, vainilla y frutos rojos frescos sobre una base crocante de galleta.',
         images: [
-          'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?w=500&h=400&fit=crop&q=80',
+          'images/cheesecake.png',
         ],
       },
       {
         id: 2,
-        name: 'Caja Macarons x12',
-        category: 'macarons',
+        name: 'Bombas de Crema x20',
+        category: 'Bombas de Crema',
         badge: 'Popular',
         badgeColor: 'bg-rosa-hover text-white',
-        description: 'Selección de 12 macarons franceses artesanales: pistacho, frambuesa, chocolate belga, lavanda, caramelo y limón.',
-        price: 12900,
+        description: 'Macarons artesanales con almendras, claras, manteca y rellenos de frambuesa, pistacho, chocolate y limón.',
         images: [
-          'https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1558326567-98ae2405596b?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1612201142855-7e2d7d5ed2ec?w=500&h=400&fit=crop&q=80',
+          'images/bombas.jpg',
         ],
       },
       {
         id: 3,
-        name: 'Tarta de Frutos Rojos',
+        name: 'Marquesa',
         category: 'tartas',
         badge: 'De Estación',
         badgeColor: 'bg-red-400 text-white',
-        description: 'Base crocante de masa sablée, crema pastelera de vainilla y mix de frutos rojos frescos con glaseado espejo.',
-        price: 14200,
+        description: 'Bizcochuelo suave, crema y frutos rojos frescos con un toque dulce y equilibrado.',
         images: [
-          'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1486427944544-d2c246c4d898?w=500&h=400&fit=crop&q=80',
+          'images/marquesa.JPG',
         ],
       },
       {
@@ -779,40 +635,32 @@
         category: 'especial',
         badge: 'Vegano · Sin TACC',
         badgeColor: 'bg-green-500 text-white',
-        description: 'Brownie húmedo de cacao premium con harina de almendras, dátiles orgánicos y chips de chocolate amargo 70%.',
-        price: 8900,
+        description: 'Cacao premium, harina de almendras, dátiles y chips de chocolate amargo.',
         images: [
-          'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1515037893149-de7f840978e2?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1589375890312-94a229b32717?w=500&h=400&fit=crop&q=80',
+          'images/chocotorta',
         ],
       },
       {
         id: 5,
-        name: 'Torta Red Velvet',
+        name: 'Chocotorta',
         category: 'tortas',
         badge: 'Premium',
         badgeColor: 'bg-red-500 text-white',
-        description: 'Suaves capas de bizcochuelo red velvet con frosting de queso crema y decoración en tonos crema y rojo.',
-        price: 19800,
+        description: 'Queso crema, galletitas chocolinas, dulce de leche y cacao en una textura cremosa.',
         images: [
-          'https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1562777717-dc6984f65a63?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1557979619-445218f326b9?w=500&h=400&fit=crop&q=80',
+          'images/chocotorta',
         ],
       },
       {
         id: 6,
-        name: 'Tarta Limón Merengue',
+        name: 'Tiramisu',
         category: 'tartas',
         badge: 'Clásico',
         badgeColor: 'bg-yellow-400 text-cacao',
-        description: 'Crema de limón sedosa sobre base de masa quebrada, coronada con merengue italiano dorado con soplete.',
-        price: 13500,
+        description: 'Mascarpone, café, cacao y bizcochuelo savoiardi en una capa suave y esponjosa.',
         images: [
-          'https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1587314168485-3236d6710814?w=500&h=400&fit=crop&q=80',
-          'https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=500&h=400&fit=crop&q=80',
+          'images/tiramisu.JPG',
+          'images/tiramisu2.JPG',
         ],
       },
     ];
@@ -820,13 +668,13 @@
     /* ============================================
        FORMAT PRICE (ARS)
     ============================================ */
-    function formatPrice(price) {
-      return new Intl.NumberFormat('es-AR', {
-        style: 'currency',
-        currency: 'ARS',
-        minimumFractionDigits: 0,
-      }).format(price);
-    }
+    // function formatPrice(price) {
+    //   return new Intl.NumberFormat('es-AR', {
+    //     style: 'currency',
+    //     currency: 'ARS',
+    //     minimumFractionDigits: 0,
+    //   }).format(price);
+    // }
 
     /* ============================================
        RENDER PRODUCT CARDS
@@ -869,8 +717,8 @@
             <p class="text-xs text-cacao-light leading-relaxed line-clamp-3">${product.description}</p>
             
             <div class="flex items-center justify-between pt-1">
-              <span class="font-display text-xl font-bold text-dorado">${formatPrice(product.price)}</span>
-              <a href="https://wa.me/5493424471643?text=${encodeURIComponent(`Hola! Me interesa pedir: ${product.name} (${formatPrice(product.price)})`)}"
+              <span class="font-display text-xl font-bold text-dorado"> </span>
+              <a href="https://wa.me/5493424471643?text=${encodeURIComponent(`Hola! Me interesa pedir: ${product.name}`)}"
                  target="_blank" rel="noopener noreferrer"
                  class="inline-flex items-center gap-1.5 bg-cacao hover:bg-cacao-light text-cream px-4 py-2 rounded-full text-xs font-semibold transition-colors">
                 <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
